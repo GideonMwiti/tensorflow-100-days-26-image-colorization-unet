@@ -1,0 +1,13 @@
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local downloads / outputs
+test_color.jpg
+fallback_test.jpg
+
+# OS files
+.DS_Store
+Thumbs.db
